@@ -1,5 +1,7 @@
 # xSPRV
 
+![xSRPV](assets/xsprv-banner.png)
+
 We build practical tools that help teams improve software security
 and streamline software delivery.
 
